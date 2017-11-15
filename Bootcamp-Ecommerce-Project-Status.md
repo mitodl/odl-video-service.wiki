@@ -1,4 +1,4 @@
-ODL Video Service (OVS)
+Bootcamp Ecommerce
 ============
 
 Description

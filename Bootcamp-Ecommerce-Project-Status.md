@@ -32,4 +32,4 @@ Scope
 
 Developer Resources and Test Data
 ---------------------------------
-- TBD
+- Fluid Review documentation: http://docs.fluidreview.com/fluidreview/authentication.html

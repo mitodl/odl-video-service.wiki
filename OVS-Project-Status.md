@@ -4,22 +4,22 @@ ODL Video Service (OVS)
 Description
 ------------
 
-TBD
+An ecommerce application that integrates with other services from http://bootcamp.mit.edu/
 
 Project Details
 ---------------
 
 - link to project proposal tbd
 - link to screen mocks tbd
-- [CI site](https://video-ci.odl.mit.edu) | [RC site](https://video-rc.odl.mit.edu) | [Production](https://video.odl.mit.edu)
-- [GitHub repository](https://github.com/mitodl/odl-video-service)
-- [GitHub issue tracker](https://github.com/mitodl/odl-video-service/issues)
-- [Open Pull requests](https://github.com/mitodl/odl-video-service/pulls)
+- [CI site](https://bootcamp-ecommerce-ci.herokuapp.com/) | [RC site](https://bootcamp-rc.odl.mit.edu/) | [Production](https://bootcamp.odl.mit.edu/)
+- [GitHub repository](https://github.com/mitodl/bootcamp-ecommerce)
+- [GitHub issue tracker](https://github.com/mitodl/bootcamp-ecommerce/issues)
+- [Open Pull requests](https://github.com/mitodl/bootcamp-ecommerce/pulls)
 
 Status
 -------
-- Automated Lecture Capture in production
-- Public access to videos in development
+- In production with admissions system v1, https://admissions.herokuapp.com
+- Starting integration with admissions system v2, from FluidReview.com
 
 Blockers
 ------------------
@@ -27,7 +27,8 @@ Blockers
 
 Scope
 ------------
-- TBD
+- Bootcamp Ecommerce only handles the purchase flow, including integration with CyberSource
+- Reporting is handled by BI
 
 Developer Resources and Test Data
 ---------------------------------

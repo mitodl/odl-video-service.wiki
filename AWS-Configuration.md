@@ -1,5 +1,4 @@
 ## AWS configuration: S3 and CloudFront
-Cors configuration for S3 buckets:
 
 ### S3
 Buckets should have this CORS configuration:

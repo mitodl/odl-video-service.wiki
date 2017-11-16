@@ -20,7 +20,7 @@ Create four S3 Origins, one each for these buckets:
   - `VIDEO_S3_BUCKET`
   - `VIDEO_S3_THUMBNAIL_BUCKET`, 
   - `VIDEO_S3_SUBTITLE_BUCKET`
-  - `VIDEO_S3_TRANSCODE_BUCKET` buckets
+  - `VIDEO_S3_TRANSCODE_BUCKET`
 
 For each origin:
   - Restrict Bucket Access

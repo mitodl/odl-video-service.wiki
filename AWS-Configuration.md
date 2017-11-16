@@ -9,7 +9,7 @@ Buckets should have this CORS configuration:
 		<AllowedOrigin>*</AllowedOrigin>
 		<AllowedMethod>GET</AllowedMethod>
 		<MaxAgeSeconds>3000</MaxAgeSeconds>
-		<AllowedHeader>Authorization</AllowedHeader>
+		<AllowedHeader>*</AllowedHeader>
 	</CORSRule>
 </CORSConfiguration>
 ```
